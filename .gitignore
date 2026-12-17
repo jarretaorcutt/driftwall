@@ -1,0 +1,10 @@
+# build output
+Driftwall.exe
+Driftwall.scr
+*.pdb
+
+# per-user state (never commit: may hold private links)
+settings.ini
+*.log
+cache/
+out/
